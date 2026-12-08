@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qmart - Home</title>
+    <link rel="stylesheet" href="../shared/style.css">
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <nav>
+        <img class="logo" src="../home/image.png" alt="Qmart logo">
+        <a href="../home/index.html">Home</a>
+        <div class="search-box">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/></svg>
+            <input type="search" placeholder="Search products........." id="searchProduct">
+        </div>
+        <a href="../cart/cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+        <button class="btn" id="logoutBtn">Logout</button>
+    </nav>
+
+    <div id="productContainer"></div>
+
+    <script src="../shared/common.js"></script>
+    <script src="./index.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: aliceblue;
+}
+
+#login {
+    width: 450px;
+    max-width: 95%;
+    margin: 80px auto;
+    padding: 40px;
+    line-height: 2;
+    text-align: center;
+    border-radius: 20px;
+    border: 1px solid;
+    background: #ffffff55;
+}
+
+#formContainer input,
+#formContainer button {
+    height: 37px;
+    width: 270px;
+    max-width: 100%;
+    margin-top: 20px;
+    border-radius: 5px;
+    padding: 0 10px;
+}
+
+.submit-btn {
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#error {
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+    min-height: 20px;
+}
+
+.link {
+    text-decoration: none;
+    color: black;
+}

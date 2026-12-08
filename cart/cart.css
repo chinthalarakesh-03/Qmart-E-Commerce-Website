@@ -1,0 +1,54 @@
+#cartContainer {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.cart-item {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    background-color: aqua;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.cart-item img {
+    height: 200px;
+    width: 250px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.middle {
+    flex: 1;
+    min-width: 250px;
+    line-height: 26px;
+}
+
+.actions {
+    text-align: center;
+}
+
+.qty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.qty button {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.totalAmount {
+    text-align: right;
+    color: white;
+    margin-top: 10px;
+}

@@ -1,0 +1,46 @@
+#productContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 10px;
+    margin-top: 30px;
+    padding-bottom: 30px;
+}
+
+.card {
+    width: 300px;
+    max-width: 95%;
+    background-color: rgba(255, 255, 255, 0.658);
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.card img {
+    height: 250px;
+    width: 100%;
+    object-fit: contain;
+}
+
+.card h2 {
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+.row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.rating {
+    background-color: rgb(46, 211, 46);
+    border-radius: 10px;
+    padding: 4px 12px;
+    font-size: 16px !important;
+}
+
+.stock {
+    color: rgb(207, 2, 2);
+    font-size: 16px !important;
+}
